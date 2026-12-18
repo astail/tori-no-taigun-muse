@@ -1,5 +1,5 @@
 # Static site only. No build step, no secrets, no dependencies.
-FROM nginx:1.27-alpine
+FROM nginx:1.31-alpine
 COPY index.html styles.css /usr/share/nginx/html/
 COPY src /usr/share/nginx/html/src
 EXPOSE 80
